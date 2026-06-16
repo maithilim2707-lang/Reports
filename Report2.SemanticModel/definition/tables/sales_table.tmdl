@@ -1,0 +1,117 @@
+table sales_table
+	lineageTag: 3a7e0c03-22d0-4671-8afc-1fae5c918641
+
+	column OrderID
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c030793-dc24-4835-9aee-cb19c994c8ff
+		summarizeBy: count
+		sourceColumn: OrderID
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 716beb07-26f2-4f13-8891-0b79eeba9e1e
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		variation Variation
+			isDefault
+			relationship: bfe04796-52bc-42b8-9e6d-7e1d099609c2
+			defaultHierarchy: LocalDateTable_711c87e5-9c8a-4a7c-8500-8815ed666158.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CustomerID
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ea96735-9292-4789-bdde-0874c4de9022
+		summarizeBy: count
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		lineageTag: a645cd47-f2e3-4452-bff7-be4fc47f9e1a
+		summarizeBy: count
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 98978652-4686-4b92-b292-d0614b281401
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: e94a8fed-fa08-43ce-a010-5d6ff2e39487
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPrice
+		dataType: double
+		lineageTag: 4168525e-d3f9-4429-bc73-8bcaa9192674
+		summarizeBy: sum
+		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Sales
+		dataType: double
+		lineageTag: aa58a9a6-5f7e-4ea0-8db6-28bfe7c3137f
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Discount
+		dataType: double
+		lineageTag: e2a29dc0-da7c-44bc-af65-61d16d42d2ad
+		summarizeBy: sum
+		sourceColumn: Discount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Profit
+		dataType: double
+		lineageTag: c4ed62e2-3910-4300-85f0-ec862db41420
+		summarizeBy: sum
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition sales_table = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Databases("salessql2701.database.windows.net"),
+				    salesdb = Source{[Name="salesdb"]}[Data],
+				    dbo_sales_table = salesdb{[Schema="dbo",Item="sales_table"]}[Data]
+				in
+				    dbo_sales_table
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,42 @@
+{
+  "config": "{\"version\":\"5.67\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY25SU10\",\"type\":2,\"version\":{\"visual\":\"2.1.0\",\"report\":\"3.0.0\",\"page\":\"2.3.0\"}}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "items": [
+          {
+            "name": "CY25SU10",
+            "path": "BaseThemes/CY25SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "609432f3535190253692",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"dfa5cb17117790b348b5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.448891554591802,\"y\":0,\"z\":0,\"width\":769.1397725437727,\"height\":436.53878982214127,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"sales_table.Region\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(sales_table.Profit)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"sales_table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Region\"},\"Name\":\"sales_table.Region\",\"NativeReferenceName\":\"Region\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Profit\"}},\"Function\":0},\"Name\":\"Sum(sales_table.Profit)\",\"NativeReferenceName\":\"Sum of Profit\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Profit\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 436.54,
+          "queryBinary": "H4sIAAAAAAAEAMWSTU/DMAyG/8qUE0gVahGn3tjYOCBgbGgc0IRC6pWgNqncBKiq/nfstKNDghMHbv58/cRxK2a2LKXJapE+tmINZDut7jxgcyGdXL/ICoYSkbYiJNjYANbaGpGeRmKBtgztN7IEkYpaRGJOMq5hRxZQPzn5XACF75uKKuJuG9GsApQLfTNb+NKw7PyjQqh7ZcKxHhWsYDc6Qb7rIrFEWwGGESvIuYGCe4Bx5smQ5JzTbywGCEbBUPrV24rzPEfIqcr+gPJHRDJ32oXowhvVz4hH4rUvjw6p+/rjX7GpfmJ3k70srfMWM8BpE/Z5oRGGGfQ934H/4ZVdt6XIVJtMm5wVlqhL2d/RJVpfUbi/PxJ47cnZj6NkG1r5EleQebWn5sCGWQnjLDrUe6Ap9r1/izd0XkkcM0E0XmzS8U5AeVa7Boda1Vea7zth0k/scEW6EwMAAA==",
+          "width": 769.14,
+          "x": 9.45,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

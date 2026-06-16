@@ -1,0 +1,5 @@
+relationship bfe04796-52bc-42b8-9e6d-7e1d099609c2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: sales_table.OrderDate
+	toColumn: LocalDateTable_711c87e5-9c8a-4a7c-8500-8815ed666158.Date
+

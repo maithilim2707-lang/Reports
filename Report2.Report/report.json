@@ -1,0 +1,43 @@
+{
+  "config": "{\"version\":\"5.67\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY25SU10\",\"version\":{\"visual\":\"2.1.0\",\"report\":\"3.0.0\",\"page\":\"2.3.0\"},\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY25SU10",
+            "path": "BaseThemes/CY25SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "61474513ba861a3db080",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"143b4c449496c916bb04\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.448891554591802,\"y\":0,\"z\":0,\"width\":527.2481487462226,\"height\":534.807261989896,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Category\":[{\"queryRef\":\"sales_table.Region\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(sales_table.Sales)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"sales_table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Region\"},\"Name\":\"sales_table.Region\",\"NativeReferenceName\":\"Region\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Sales\"}},\"Function\":0},\"Name\":\"Sum(sales_table.Sales)\",\"NativeReferenceName\":\"Sum of Sales\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Sales\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 534.81,
+          "queryBinary": "H4sIAAAAAAAEAL2STU/DMAyG/8qUE0gV2uDWGxsbBwSMddoFTSikXglqkspNEFXV/46ddh9IcELi1OS1/fqJ61bMnDHS5rVIn1uRAZ29Vk8BsLmRXmZvsoIhRaStiAE+bABr7axILxOxQGdi+YM0IFJRi0TMycY3fJEl1C9evpZA8rqpKGPcbRPqVYLysW7mymAs284/K4S6dyYcF1DBCnbHS7TvukQs0VWAscUKCi4gcQ9w7HkxBDnm9QebAYJVMKQealtxXRQIBWW5H1D+iJgxURQXwaq+xfgInAVzdgod089/hab0kduNBlOa5SPmgNMmDvNGIwwd6N98p/3/J3bdlpSptrm2BRssURvZ79AtulCR3O8eWb334HwfJ5NtLOUtXEEe1B6ahQ2jEsVVcuq3dhV9OkY4rOek4xmAClx+Dx61qu80L/OE0b4A90x5ZQADAAA=",
+          "width": 527.25,
+          "x": 9.45,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}
